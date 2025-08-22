@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Williansyah</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #004080, #0073e6);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #003366;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    section {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #004080;
+      margin-bottom: 15px;
+    }
+    .skills, .experience {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Williansyah Nur Septyawan</h1>
+    <p>Lulusan Teknik Sipil | Drafter | Desainer Grafis</p>
+  </header>
+
+  <!-- Navigasi -->
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#experience">Pengalaman</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <!-- Tentang -->
+  <section id="about">
+    <h2>👋 Tentang Saya</h2>
+    <p>Saya adalah lulusan <strong>Teknik Sipil</strong> yang memiliki pengalaman dalam
+       perhitungan RAB, pembuatan gambar teknik menggunakan AutoCAD, serta desain grafis dengan CorelDraw. 
+       Saya terbiasa membuat logo, banner, dan berbagai kebutuhan visual lainnya.</p>
+  </section>
+
+  <!-- Pengalaman -->
+  <section id="experience">
+    <h2>📂 Pengalaman</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>Perhitungan RAB</h3>
+        <p>Berpengalaman dalam menghitung anggaran biaya untuk proyek konstruksi dengan teliti dan efisien.</p>
+      </div>
+      <div class="card">
+        <h3>Gambar AutoCAD</h3>
+        <p>Membuat desain dan gambar teknik (jalan, jembatan, dan struktur sipil lainnya) dengan akurat.</p>
+      </div>
+      <div class="card">
+        <h3>Desain Grafis</h3>
+        <p>Menggunakan CorelDraw untuk membuat logo, banner, dan media promosi sesuai kebutuhan klien.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keahlian -->
+  <section id="skills">
+    <h2>💻 Keahlian</h2>
+    <div class="skills">
+      <div class="card"><h3>Microsoft Word</h3></div>
+      <div class="card"><h3>Microsoft Excel</h3></div>
+      <div class="card"><h3>Microsoft PowerPoint</h3></div>
+      <div class="card"><h3>AutoCAD</h3></div>
+      <div class="card"><h3>CorelDraw</h3></div>
+      <div class="card"><h3>Photoshop</h3></div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact">
+    <h2>📞 Kontak</h2>
+    <p>Email: <a href="mailto:mamockg@gmail.com">mamockg@gmail.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Williansyah Nur Septyawan | Dibuat dengan ❤ menggunakan HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
